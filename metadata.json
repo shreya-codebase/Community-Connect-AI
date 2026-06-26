@@ -1,0 +1,6 @@
+{
+  "name": "Community Connect",
+  "description": "A citizen-government collaboration platform to report, track, and resolve public infrastructure issues powered by Gemini AI.",
+  "requestFramePermissions": ["camera"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
